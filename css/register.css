@@ -1,0 +1,159 @@
+        body {
+            background: linear-gradient(135deg, #1e4a5f 0%, #12343e 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .simple-card {
+            background: white;
+            border-radius: 24px;
+            padding: 3rem;
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .simple-card h2 {
+            color: #1e4a5f;
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .simple-card .subtitle {
+            color: #6c757d;
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .form-control-simple {
+            border: none;
+            border-bottom: 2px solid #e9ecef;
+            border-radius: 0;
+            padding: 0.75rem 0;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+            background: transparent;
+        }
+
+        .form-control-simple:focus {
+            border-bottom-color: #1e4a5f;
+            box-shadow: none;
+            outline: none;
+        }
+
+        .input-group-simple {
+            margin-bottom: 1.75rem;
+        }
+
+        .input-group-simple label {
+            color: #495057;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.25rem;
+            display: block;
+        }
+
+        .btn-simple {
+            background: #1e4a5f;
+            color: white;
+            border: none;
+            padding: 0.9rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+            border-radius: 50px;
+            width: 100%;
+            transition: all 0.2s;
+            margin: 1.5rem 0 1.5rem 0;
+        }
+
+        .btn-simple:hover {
+            background: #12343e;
+            transform: translateY(-1px);
+            box-shadow: 0 7px 14px rgba(30, 74, 95, 0.2);
+        }
+
+        .link-simple {
+            color: #1e4a5f;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .link-simple:hover {
+            color: #12343e;
+            text-decoration: underline;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #adb5bd;
+            font-size: 0.9rem;
+            margin: 1.5rem 0;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .divider::before {
+            margin-right: 1rem;
+        }
+
+        .divider::after {
+            margin-left: 1rem;
+        }
+
+        .form-text {
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-top: 0.5rem;
+        }
+
+        .password-strength {
+            height: 4px;
+            background: #e9ecef;
+            border-radius: 2px;
+            margin-top: 8px;
+            transition: all 0.3s;
+        }
+
+        .password-strength-bar {
+            height: 100%;
+            border-radius: 2px;
+            transition: all 0.3s;
+            width: 0%;
+        }
+
+        .password-strength-bar.weak {
+            background: #dc3545;
+            width: 33%;
+        }
+
+        .password-strength-bar.medium {
+            background: #ffc107;
+            width: 66%;
+        }
+
+        .password-strength-bar.strong {
+            background: #28a745;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .simple-card {
+                padding: 2rem;
+            }
+        }

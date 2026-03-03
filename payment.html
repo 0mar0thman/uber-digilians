@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uber</title>
+  <link rel="icon" href="assets/80035855353.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Carrois+Gothic&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/payment.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #1e4a5f;">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span>Uber</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+        aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-list-gap">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Carpool</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Bus</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              More
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Contact Us</a></li>
+              <li><a class="dropdown-item" href="#">FAQ</a></li>
+              <li><a class="dropdown-item" href="#">Support</a></li>
+              <li><a class="dropdown-item" href="#">Blog</a></li>
+              <li><a class="dropdown-item" href="#">Careers</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <div class="dropdown">
+            <button class="btn btn-link text-white text-decoration-none dropdown-toggle p-0" type="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <img src="assets/earth-africa-solid-full.svg" width="25" alt=""> EN
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item active" href="#">English (EN)</a></li>
+              <li><a class="dropdown-item" href="#">العربية (AR)</a></li>
+            </ul>
+          </div>
+          <div class="login-signin">
+            <a href="login.html" class="me-2 login">Log In</a>
+            <a href="register.html" class="btn btn-outline-light btn-sm px-3 rounded-pill signup">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== MAIN BOOKING FORM ========== -->
+  <main class="container py-5">
+    <div class="row mb-4">
+      <div class="col">
+        <h1 class="fw-bold"><i class="fa-regular fa-pen-to-square me-2 text-brand"></i> Complete Your Booking</h1>
+        <p class="text-secondary">Please fill in your details and choose a payment method to confirm your ride.</p>
+      </div>
+    </div>
+
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <div class="booking-card">
+          <div class="booking-header">
+            <h3 class="mb-0 fw-bold"><i class="fa-regular fa-credit-card me-2"></i> Booking & Payment Details</h3>
+          </div>
+          <div class="p-4 p-md-5">
+            <form id="bookingForm">
+
+              <h5 class="section-title">Personal information</h5>
+              <div class="row g-4 mb-4">
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Full name</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-user"></i></span>
+                    <input type="text" name="fullName" class="form-control" value="Omar Osman" placeholder="As on ID">
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Phone number</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-phone"></i></span>
+                    <input type="tel" name="phone" class="form-control" value="01024456408" placeholder="Contact">
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Email address</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                    <input type="email" name="email" class="form-control" value="omar.mohamed11221@gmail.com"
+                      placeholder="Confirmation">
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Date of birth</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-calendar"></i></span>
+                    <input type="text" name="dob" class="form-control" value="15/08/1995" placeholder="DD/MM/YYYY">
+                  </div>
+                </div>
+
+              </div>
+
+              <h5 class="section-title mt-5">Trip details</h5>
+              <div class="row g-4 mb-4 bg-soft-mint p-4 rounded-4">
+
+                <div class="col-md-4">
+                  <span class="text-secondary">From</span>
+                  <p class="fw-bold fs-6 mb-0">
+                    <i class="fa-solid fa-location-dot text-brand me-1"></i>
+                    <input type="hidden" name="from" value="Dubai (City Center)">
+                    Cairo (City Center)
+                  </p>
+                </div>
+
+                <div class="col-md-4">
+                  <span class="text-secondary">To</span>
+                  <p class="fw-bold fs-6 mb-0">
+                    <i class="fa-solid fa-flag-checkered text-brand me-1"></i>
+                    <input type="hidden" name="to" value="Alexandria (Airport)">
+                    Alexandria (Airport)
+                  </p>
+                </div>
+
+                <div class="col-md-4">
+                  <span class="text-secondary">Departure</span>
+                  <p class="fw-bold fs-6 mb-0">
+                    <i class="fa-regular fa-clock text-brand me-1"></i>
+                    <input type="hidden" name="departure" value="25 Mar 2026 | 09:30 AM">
+                    25 Mar 2026 | 09:30 AM
+                  </p>
+                </div>
+
+                <div class="col-md-4">
+                  <span class="text-secondary">Car type</span>
+                  <p class="fw-bold fs-6 mb-0">
+                    <i class="fa-solid fa-car text-brand me-1"></i>
+                    <input type="hidden" name="carType" value="Economy (Hyundai Accent)">
+                    Economy (Hyundai Accent)
+                  </p>
+                </div>
+
+                <div class="col-md-4">
+                  <span class="text-secondary">Driver</span>
+                  <p class="fw-bold fs-6 mb-0">
+                    <i class="fa-solid fa-id-card text-brand me-1"></i>
+                    <input type="hidden" name="driver" value="Ahmed Hassan (with driver)">
+                    Ahmed Hassan (with driver)
+                  </p>
+                </div>
+
+                <div class="col-md-4">
+                  <span class="text-secondary">Passengers</span>
+                  <p class="fw-bold fs-6 mb-0">
+                    <i class="fa-solid fa-users text-brand me-1"></i>
+                    <input type="hidden" name="passengers" value="1 passenger">
+                    3 passenger
+                  </p>
+                </div>
+
+              </div>
+
+              <h5 class="section-title mt-5">Additional notes</h5>
+              <div class="mb-4">
+                <textarea name="notes" class="form-control" rows="2">I'd prefer a window seat if possible</textarea>
+              </div>
+
+              <h5 class="section-title mt-5">Payment method</h5>
+
+              <input type="hidden" name="paymentMethod" id="selectedPaymentMethod" value="creditCard">
+
+              <div class="bg-light p-4 rounded-4 mb-4">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <div class="form-check card-option p-3 border rounded-3" style="cursor: pointer;"
+                      onclick="document.getElementById('creditRadio').click();">
+                      <input class="form-check-input" type="radio" name="paymentMethodGroup" id="creditRadio"
+                        value="creditCard" checked>
+                      <label class="form-check-label fw-bold ms-2" for="creditRadio">
+                        <i class="bi bi-credit-card me-2"></i>Credit Card
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="form-check card-option p-3 border rounded-3" style="cursor: pointer;"
+                      onclick="document.getElementById('walletRadio').click();">
+                      <input class="form-check-input" type="radio" name="paymentMethodGroup" id="walletRadio"
+                        value="wallet">
+                      <label class="form-check-label fw-bold ms-2" for="walletRadio">
+                        <i class="bi bi-wallet2 me-2"></i>Wallet
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="form-check card-option p-3 border rounded-3" style="cursor: pointer;"
+                      onclick="document.getElementById('cashRadio').click();">
+                      <input class="form-check-input" type="radio" name="paymentMethodGroup" id="cashRadio"
+                        value="cash">
+                      <label class="form-check-label fw-bold ms-2" for="cashRadio">
+                        <i class="bi bi-cash-stack me-2"></i>Cash
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="creditCardDetails" class="bg-light p-4 rounded-4">
+                <h6 class="fw-bold mb-3">Credit card details</h6>
+
+                <div class="row g-4">
+
+                  <div class="col-12">
+                    <label class="form-label">Card number</label>
+                    <input type="number" name="cardNumber" class="form-control" value="3214 9985 6654 4242" placeholder="**** **** **** 6542">
+                  </div>
+
+                  <div class="col-md-4">
+                    <label class="form-label">Expiry date</label>
+                    <input type="text" name="expiry" class="form-control" value="12/28">
+                  </div>
+
+                  <div class="col-md-4">
+                    <label class="form-label">CVV</label>
+                    <input type="text" name="cvv" class="form-control" value="***">
+                  </div>
+
+                  <div class="col-md-4">
+                    <label class="form-label">Cardholder name</label>
+                    <input type="text" name="cardHolder" class="form-control" value="OMAR M...">
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" name="terms" id="termsCheck" checked>
+                <label class="form-check-label" for="termsCheck">
+                  I agree to terms
+                </label>
+              </div>
+
+              <div class="d-grid gap-3 d-md-flex justify-content-md-end">
+                <button class="btn btn-outline-custom px-5" type="submit">
+                  Confirm booking
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="booking-card">
+          <div class="booking-header" style="background: linear-gradient(135deg, #0f3b4a, #1e4a5f);">
+            <h4 class="mb-0 fw-bold"><i class="fa-solid fa-receipt me-2"></i> Booking Summary</h4>
+          </div>
+          <div class="p-4">
+            <div class="summary-item">
+              <span>Approx. distance</span>
+              <span class="fw-bold">130 km</span>
+            </div>
+            <div class="summary-item">
+              <span>Duration</span>
+              <span class="fw-bold">1h 40min</span>
+            </div>
+            <div class="summary-item">
+              <span>Car type</span>
+              <span class="fw-bold">Economy</span>
+            </div>
+            <div class="summary-item">
+              <span>Ride fare</span>
+              <span class="fw-bold">120 AED</span>
+            </div>
+            <div class="summary-item">
+              <span>Service fee</span>
+              <span class="fw-bold">12 AED</span>
+            </div>
+            <div class="summary-item">
+              <span>Discount</span>
+              <span class="fw-bold text-success">- 10 AED</span>
+            </div>
+            <div class="divider"></div>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="h5 fw-bold">Total</span>
+              <span class="price-tag">122 AED</span>
+            </div>
+            <p class="small text-secondary mt-2"><i class="fa-solid fa-circle-info me-1"></i> All taxes & fees
+              included</p>
+            <hr>
+            <div class="d-flex gap-3 align-items-center mt-4">
+              <img src="https://randomuser.me/api/portraits/men/44.jpg" class="rounded-circle" width="60" height="60"
+                alt="driver">
+              <div>
+                <h6 class="fw-bold mb-1">Ahmed Hassan</h6>
+                <div class="d-flex align-items-center gap-2">
+                  <span class="badge bg-soft-mint text-brand">★ 4.92</span>
+                  <span class="small">120 rides</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 small">
+              <i class="fa-solid fa-shield text-brand me-1"></i> Verified ID<br>
+              <i class="fa-regular fa-circle-check text-brand me-1"></i> Positive reviews
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-0 bg-soft-mint p-3 mt-4 rounded-4">
+          <div class="d-flex gap-3 align-items-center">
+            <i class="fa-solid fa-headset fs-1 text-brand"></i>
+            <div>
+              <h6 class="fw-bold mb-1">Need help?</h6>
+              <p class="small mb-0">24/7 support team <br> <a href="#" class="text-brand">Contact us</a></p>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ========== MAP SECTION ========== -->
+        <div class="mt-5">
+          <h5 class="section-title mb-3">
+            <i class="fa-regular fa-map me-2"></i> Trip Route Map
+          </h5>
+
+          <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+            <div class="bg-light p-2 border-bottom d-flex align-items-center gap-2">
+              <div class="d-flex gap-1 ms-2">
+                <span class="bg-danger rounded-circle" style="width: 12px; height: 12px;"></span>
+                <span class="bg-warning rounded-circle" style="width: 12px; height: 12px;"></span>
+                <span class="bg-success rounded-circle" style="width: 12px; height: 12px;"></span>
+              </div>
+              <span class="small text-secondary ms-2">uber-route.com/map</span>
+            </div>
+
+            <div class="position-relative bg-soft-mint" style="height: 300px;">
+              <svg class="position-absolute w-100 h-100" style="opacity: 0.1;">
+                <defs>
+                  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e4a5f" stroke-width="0.5" />
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+              </svg>
+
+              <div class="position-relative w-100 h-100">
+                <div class="position-absolute" style="top: 40%; left: 20%;">
+                  <div class="d-flex flex-column align-items-center">
+                    <div class="bg-brand text-white rounded-circle d-flex align-items-center justify-content-center"
+                      style="width: 36px; height: 36px; box-shadow: 0 4px 10px rgba(30, 74, 95, 0.3);">
+                      <i class="fa-solid fa-circle-dot fs-6"></i>
+                    </div>
+                    <span class="badge bg-white text-brand border mt-2 px-3 py-2 rounded-pill fw-normal">
+                      <i class="fa-solid fa-location-dot me-1"></i> Cairo
+                    </span>
+                  </div>
+                </div>
+
+                <div class="position-absolute" style="top: 20%; right: 20%;">
+                  <div class="d-flex flex-column align-items-center">
+                    <div class="bg-warning text-white rounded-circle d-flex align-items-center justify-content-center"
+                      style="width: 36px; height: 36px; box-shadow: 0 4px 10px rgba(255, 193, 7, 0.3);">
+                      <i class="fa-solid fa-flag-checkered fs-6"></i>
+                    </div>
+                    <span class="badge bg-white text-warning border mt-2 px-3 py-2 rounded-pill fw-normal">
+                      <i class="fa-solid fa-flag me-1"></i> Alexandria
+                    </span>
+                  </div>
+                </div>
+
+                <svg class="position-absolute w-100 h-100" style="top: 0; left: 0; pointer-events: none;">
+                  <path d="M 22% 42% Q 45% 25%, 78% 22%" stroke="#1e4a5f" stroke-width="3" fill="none"
+                    stroke-dasharray="8 8" stroke-linecap="round" />
+                  <circle cx="45%" cy="30%" r="6" fill="#1e4a5f">
+                    <animate attributeName="cx" values="22%;78%;22%" dur="8s" repeatCount="indefinite" />
+                    <animate attributeName="cy" values="42%;22%;42%" dur="8s" repeatCount="indefinite" />
+                  </circle>
+                </svg>
+
+                <div class="position-absolute bottom-0 start-0 p-3">
+                  <div class="d-flex gap-3">
+                    <div class="bg-white rounded-3 p-2 shadow-sm">
+                      <small class="text-secondary">Total distance</small>
+                      <p class="fw-bold mb-0 text-brand">130 km</p>
+                    </div>
+                    <div class="bg-white rounded-3 p-2 shadow-sm">
+                      <small class="text-secondary">Est. time</small>
+                      <p class="fw-bold mb-0 text-brand">1h 40min</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="position-absolute" style="top: 60%; left: 35%;">
+                  <span class="badge bg-white text-secondary border rounded-pill px-2 py-1">
+                    <i class="fa-solid fa-map-pin me-1 text-brand"></i> Tanta
+                  </span>
+                </div>
+                <div class="position-absolute" style="top: 45%; left: 55%;">
+                  <span class="badge bg-white text-secondary border rounded-pill px-2 py-1">
+                    <i class="fa-solid fa-map-pin me-1 text-brand"></i> Kafr El-Zayat
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-light p-3 border-top d-flex justify-content-between align-items-center flex-wrap gap-2">
+              <div class="d-flex gap-2">
+                <span class="badge bg-white text-brand border rounded-pill px-3 py-2">
+                  <i class="fa-regular fa-clock me-1"></i> Live tracking
+                </span>
+                <span class="badge bg-white text-brand border rounded-pill px-3 py-2">
+                  <i class="fa-solid fa-road me-1"></i> Traffic: light
+                </span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-sm btn-outline-brand rounded-circle" style="width: 35px; height: 35px;">
+                  <i class="fa-solid fa-minus"></i>
+                </button>
+                <button class="btn btn-sm btn-outline-brand rounded-circle" style="width: 35px; height: 35px;">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+                <button class="btn btn-sm btn-outline-brand rounded-circle" style="width: 35px; height: 35px;">
+                  <i class="fa-solid fa-location-arrow"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-between mt-3 bg-white p-3 rounded-3 shadow-sm">
+            <div class="d-flex align-items-center gap-3">
+              <div class="bg-brand bg-opacity-10 rounded-circle p-2">
+                <i class="fa-solid fa-car-side text-brand"></i>
+              </div>
+              <div>
+                <span class="text-secondary small">Driver is on the way</span>
+                <p class="fw-bold mb-0">Arriving in 15 min</p>
+              </div>
+            </div>
+            <div class="text-end">
+              <span class="badge bg-success bg-opacity-10 text-success px-3 py-2 rounded-pill">
+                <i class="fa-regular fa-circle-check me-1"></i> On time
+              </span>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <h5 class="text-white">About Uber</h5>
+          <p class="small">Leading smart transportation platform, providing safe and comfortable rides at competitive
+            prices.</p>
+          <div>
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">t</a>
+            <a href="#" class="social-link">i</a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <h5 class="text-white">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-secondary text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">Services</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">Features</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">App</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="text-white">Support</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-secondary text-decoration-none">Contact Us</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">FAQ</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">Privacy Policy</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">Terms of Use</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="text-white">Contact Info</h5>
+          <ul class="list-unstyled text-secondary">
+            <li><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i> +1 234 567 890</li>
+            <li><i class="fa-solid fa-at" style="color: rgb(255, 255, 255);"></i> support@drive.com</li>
+            <li><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i> Cairo, EG</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <div class="text-center small text-secondary">&copy; 2024 Drive. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/scripdonet.js"></script>
+</body>
+
+</html>
